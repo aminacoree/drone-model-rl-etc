@@ -1,0 +1,92 @@
+[
+  {
+    "method": "baseline",
+    "episode": 0,
+    "success": false,
+    "collision": false,
+    "mean_error_m": 0.1717057869501845,
+    "progress_m": 25.88362813467771,
+    "reward": 93.76378579556315
+  },
+  {
+    "method": "baseline",
+    "episode": 1,
+    "success": false,
+    "collision": true,
+    "mean_error_m": 0.07602362249014276,
+    "progress_m": 7.519805170206685,
+    "reward": 11.896882601966132
+  },
+  {
+    "method": "baseline",
+    "episode": 2,
+    "success": false,
+    "collision": false,
+    "mean_error_m": 0.10405274397787939,
+    "progress_m": 7.776879002487333,
+    "reward": 22.58565258705454
+  },
+  {
+    "method": "baseline",
+    "episode": 3,
+    "success": false,
+    "collision": false,
+    "mean_error_m": 0.3456985778001271,
+    "progress_m": 7.175838344030136,
+    "reward": 11.47802064868502
+  },
+  {
+    "method": "baseline",
+    "episode": 4,
+    "success": false,
+    "collision": false,
+    "mean_error_m": 0.2595136717153696,
+    "progress_m": 23.921825865226968,
+    "reward": 80.74736787930486
+  },
+  {
+    "method": "PPO",
+    "episode": 0,
+    "success": false,
+    "collision": true,
+    "mean_error_m": 0.3638926741103471,
+    "progress_m": 8.32542929393474,
+    "reward": 8.067081133152898
+  },
+  {
+    "method": "PPO",
+    "episode": 1,
+    "success": false,
+    "collision": true,
+    "mean_error_m": 0.20948724634097135,
+    "progress_m": 7.907623313278459,
+    "reward": 12.250469863372414
+  },
+  {
+    "method": "PPO",
+    "episode": 2,
+    "success": false,
+    "collision": true,
+    "mean_error_m": 0.6121502183506125,
+    "progress_m": 8.44916545807928,
+    "reward": 0.06222702041388928
+  },
+  {
+    "method": "PPO",
+    "episode": 3,
+    "success": false,
+    "collision": true,
+    "mean_error_m": 0.6213671989020971,
+    "progress_m": 7.069735880393216,
+    "reward": -29.90366190595831
+  },
+  {
+    "method": "PPO",
+    "episode": 4,
+    "success": false,
+    "collision": true,
+    "mean_error_m": 0.3969548203999298,
+    "progress_m": 10.519269583764594,
+    "reward": 8.122074300811187
+  }
+]
