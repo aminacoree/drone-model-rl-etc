@@ -1,0 +1,623 @@
+{
+  "mode": "nominal",
+  "summary": {
+    "heuristic": {
+      "episodes": 30,
+      "successes": 7,
+      "collisions": 11,
+      "mean_progress_m": 17.54685846421684,
+      "mean_lateral_error_m": 0.2640232067053252,
+      "mean_return": 49.6800182540621
+    },
+    "PPO": {
+      "episodes": 30,
+      "successes": 0,
+      "collisions": 26,
+      "mean_progress_m": 8.082533285641233,
+      "mean_lateral_error_m": 0.6938432069958794,
+      "mean_return": -28.432117503480136
+    }
+  },
+  "episodes": [
+    {
+      "method": "heuristic",
+      "episode": 0,
+      "success": false,
+      "collision": false,
+      "mean_error_m": 0.17636107236291437,
+      "progress_m": 26.19421460375912,
+      "reward": 94.6177674117793,
+      "seed": 7100
+    },
+    {
+      "method": "PPO",
+      "episode": 0,
+      "success": false,
+      "collision": true,
+      "mean_error_m": 0.4601989514075336,
+      "progress_m": 9.207330295579105,
+      "reward": -3.718688557152227,
+      "seed": 7100
+    },
+    {
+      "method": "heuristic",
+      "episode": 1,
+      "success": false,
+      "collision": true,
+      "mean_error_m": 0.3374241908049814,
+      "progress_m": 15.770849457164243,
+      "reward": 38.10239461406272,
+      "seed": 7101
+    },
+    {
+      "method": "PPO",
+      "episode": 1,
+      "success": false,
+      "collision": true,
+      "mean_error_m": 0.6836342870710528,
+      "progress_m": 7.842346669644957,
+      "reward": -30.28787976801577,
+      "seed": 7101
+    },
+    {
+      "method": "heuristic",
+      "episode": 2,
+      "success": false,
+      "collision": true,
+      "mean_error_m": 0.3139871915280818,
+      "progress_m": 19.477105969620037,
+      "reward": 48.319273596114236,
+      "seed": 7102
+    },
+    {
+      "method": "PPO",
+      "episode": 2,
+      "success": false,
+      "collision": true,
+      "mean_error_m": 0.7337560862257304,
+      "progress_m": 4.638747884719358,
+      "reward": -19.255002137531832,
+      "seed": 7102
+    },
+    {
+      "method": "heuristic",
+      "episode": 3,
+      "success": true,
+      "collision": false,
+      "mean_error_m": 0.19534202801022477,
+      "progress_m": 28.120539307034853,
+      "reward": 112.86948642741024,
+      "seed": 7103
+    },
+    {
+      "method": "PPO",
+      "episode": 3,
+      "success": false,
+      "collision": true,
+      "mean_error_m": 0.16159662728044402,
+      "progress_m": 5.771878615181171,
+      "reward": 4.901663779732882,
+      "seed": 7103
+    },
+    {
+      "method": "heuristic",
+      "episode": 4,
+      "success": false,
+      "collision": true,
+      "mean_error_m": 0.27390653042809693,
+      "progress_m": 5.574157878734701,
+      "reward": 2.328494471130103,
+      "seed": 7104
+    },
+    {
+      "method": "PPO",
+      "episode": 4,
+      "success": false,
+      "collision": true,
+      "mean_error_m": 0.2769971436979592,
+      "progress_m": 5.598374893471605,
+      "reward": 3.263104580878249,
+      "seed": 7104
+    },
+    {
+      "method": "heuristic",
+      "episode": 5,
+      "success": false,
+      "collision": true,
+      "mean_error_m": 0.24786470260949126,
+      "progress_m": 0.484952236771624,
+      "reward": -14.763971952234442,
+      "seed": 7105
+    },
+    {
+      "method": "PPO",
+      "episode": 5,
+      "success": false,
+      "collision": true,
+      "mean_error_m": 0.1870975369946385,
+      "progress_m": 0.5348440644902107,
+      "reward": -13.182655743050855,
+      "seed": 7105
+    },
+    {
+      "method": "heuristic",
+      "episode": 6,
+      "success": false,
+      "collision": false,
+      "mean_error_m": 0.8090219425901056,
+      "progress_m": 12.529815777288814,
+      "reward": -13.070411546582726,
+      "seed": 7106
+    },
+    {
+      "method": "PPO",
+      "episode": 6,
+      "success": false,
+      "collision": false,
+      "mean_error_m": 1.1078532212932206,
+      "progress_m": 9.146223889731527,
+      "reward": -73.3738025367175,
+      "seed": 7106
+    },
+    {
+      "method": "heuristic",
+      "episode": 7,
+      "success": false,
+      "collision": false,
+      "mean_error_m": 0.24999604053248123,
+      "progress_m": 21.019357107388284,
+      "reward": 69.65936107736927,
+      "seed": 7107
+    },
+    {
+      "method": "PPO",
+      "episode": 7,
+      "success": false,
+      "collision": true,
+      "mean_error_m": 0.9465103549158445,
+      "progress_m": 7.54316601498188,
+      "reward": -49.69872770454016,
+      "seed": 7107
+    },
+    {
+      "method": "heuristic",
+      "episode": 8,
+      "success": true,
+      "collision": false,
+      "mean_error_m": 0.17788759517195601,
+      "progress_m": 28.124259990963996,
+      "reward": 112.93756516488472,
+      "seed": 7108
+    },
+    {
+      "method": "PPO",
+      "episode": 8,
+      "success": false,
+      "collision": false,
+      "mean_error_m": 1.4932362107584312,
+      "progress_m": 11.636774570127548,
+      "reward": -103.72019006509518,
+      "seed": 7108
+    },
+    {
+      "method": "heuristic",
+      "episode": 9,
+      "success": false,
+      "collision": false,
+      "mean_error_m": 0.4056731288007168,
+      "progress_m": 1.399474396799006,
+      "reward": -12.92203155286213,
+      "seed": 7109
+    },
+    {
+      "method": "PPO",
+      "episode": 9,
+      "success": false,
+      "collision": true,
+      "mean_error_m": 0.27473278964479847,
+      "progress_m": 2.771248522018516,
+      "reward": -6.223628438244992,
+      "seed": 7109
+    },
+    {
+      "method": "heuristic",
+      "episode": 10,
+      "success": false,
+      "collision": false,
+      "mean_error_m": 0.2720482284598417,
+      "progress_m": 25.91868520193376,
+      "reward": 90.1679711264921,
+      "seed": 7110
+    },
+    {
+      "method": "PPO",
+      "episode": 10,
+      "success": false,
+      "collision": true,
+      "mean_error_m": 1.0881574686503914,
+      "progress_m": 8.152191033472038,
+      "reward": -73.68285343688014,
+      "seed": 7110
+    },
+    {
+      "method": "heuristic",
+      "episode": 11,
+      "success": false,
+      "collision": true,
+      "mean_error_m": 0.1156520505951899,
+      "progress_m": 18.58640404409516,
+      "reward": 54.03333931060708,
+      "seed": 7111
+    },
+    {
+      "method": "PPO",
+      "episode": 11,
+      "success": false,
+      "collision": true,
+      "mean_error_m": 1.1867626629330736,
+      "progress_m": 15.094891126831001,
+      "reward": -60.48128016355928,
+      "seed": 7111
+    },
+    {
+      "method": "heuristic",
+      "episode": 12,
+      "success": false,
+      "collision": true,
+      "mean_error_m": 1.633677132626087,
+      "progress_m": 6.525888757164868,
+      "reward": -181.01983455991964,
+      "seed": 7112
+    },
+    {
+      "method": "PPO",
+      "episode": 12,
+      "success": false,
+      "collision": true,
+      "mean_error_m": 0.7579284577563964,
+      "progress_m": 2.175115949440579,
+      "reward": -18.119379465858586,
+      "seed": 7112
+    },
+    {
+      "method": "heuristic",
+      "episode": 13,
+      "success": false,
+      "collision": true,
+      "mean_error_m": 0.12009194661471337,
+      "progress_m": 2.5596032912094437,
+      "reward": -8.321381721492825,
+      "seed": 7113
+    },
+    {
+      "method": "PPO",
+      "episode": 13,
+      "success": false,
+      "collision": true,
+      "mean_error_m": 0.3538584419543068,
+      "progress_m": 2.5937559212568977,
+      "reward": -6.974974636915281,
+      "seed": 7113
+    },
+    {
+      "method": "heuristic",
+      "episode": 14,
+      "success": false,
+      "collision": true,
+      "mean_error_m": 0.16146297219389158,
+      "progress_m": 5.991325430179312,
+      "reward": 2.034234987006851,
+      "seed": 7114
+    },
+    {
+      "method": "PPO",
+      "episode": 14,
+      "success": false,
+      "collision": true,
+      "mean_error_m": 0.6853297507043543,
+      "progress_m": 9.926802196151748,
+      "reward": -17.66563109924366,
+      "seed": 7114
+    },
+    {
+      "method": "heuristic",
+      "episode": 15,
+      "success": false,
+      "collision": false,
+      "mean_error_m": 0.09828865663502993,
+      "progress_m": 25.59623729193855,
+      "reward": 94.05011502342033,
+      "seed": 7115
+    },
+    {
+      "method": "PPO",
+      "episode": 15,
+      "success": false,
+      "collision": true,
+      "mean_error_m": 0.5284798117801588,
+      "progress_m": 6.81003303516964,
+      "reward": -4.12870743072099,
+      "seed": 7115
+    },
+    {
+      "method": "heuristic",
+      "episode": 16,
+      "success": false,
+      "collision": false,
+      "mean_error_m": 0.3011220322402348,
+      "progress_m": 5.071251892339367,
+      "reward": 2.9716434610486857,
+      "seed": 7116
+    },
+    {
+      "method": "PPO",
+      "episode": 16,
+      "success": false,
+      "collision": true,
+      "mean_error_m": 0.24705546421613755,
+      "progress_m": 6.167014230779397,
+      "reward": 4.021244508633311,
+      "seed": 7116
+    },
+    {
+      "method": "heuristic",
+      "episode": 17,
+      "success": false,
+      "collision": false,
+      "mean_error_m": 0.10363571474549234,
+      "progress_m": 21.61404248146669,
+      "reward": 78.44656197902322,
+      "seed": 7117
+    },
+    {
+      "method": "PPO",
+      "episode": 17,
+      "success": false,
+      "collision": true,
+      "mean_error_m": 0.6264632464468657,
+      "progress_m": 11.443351253384932,
+      "reward": -25.244134342916215,
+      "seed": 7117
+    },
+    {
+      "method": "heuristic",
+      "episode": 18,
+      "success": false,
+      "collision": false,
+      "mean_error_m": 0.18197105695669308,
+      "progress_m": 24.691851138532307,
+      "reward": 88.92779564971711,
+      "seed": 7118
+    },
+    {
+      "method": "PPO",
+      "episode": 18,
+      "success": false,
+      "collision": true,
+      "mean_error_m": 0.9256731730698602,
+      "progress_m": 7.524853509149855,
+      "reward": -47.51486358138457,
+      "seed": 7118
+    },
+    {
+      "method": "heuristic",
+      "episode": 19,
+      "success": false,
+      "collision": true,
+      "mean_error_m": 0.05003527186005487,
+      "progress_m": 7.723083981166765,
+      "reward": 12.033878803084649,
+      "seed": 7119
+    },
+    {
+      "method": "PPO",
+      "episode": 19,
+      "success": false,
+      "collision": true,
+      "mean_error_m": 0.39409759424807556,
+      "progress_m": 7.470169401180849,
+      "reward": 6.689898991205196,
+      "seed": 7119
+    },
+    {
+      "method": "heuristic",
+      "episode": 20,
+      "success": false,
+      "collision": true,
+      "mean_error_m": 0.21441168313763148,
+      "progress_m": 21.178204016556375,
+      "reward": 60.15481302285202,
+      "seed": 7120
+    },
+    {
+      "method": "PPO",
+      "episode": 20,
+      "success": false,
+      "collision": true,
+      "mean_error_m": 0.7329064439784759,
+      "progress_m": 12.742397180177212,
+      "reward": -3.973486390922025,
+      "seed": 7120
+    },
+    {
+      "method": "heuristic",
+      "episode": 21,
+      "success": true,
+      "collision": false,
+      "mean_error_m": 0.12516489184799157,
+      "progress_m": 28.055730398681373,
+      "reward": 113.89273637252302,
+      "seed": 7121
+    },
+    {
+      "method": "PPO",
+      "episode": 21,
+      "success": false,
+      "collision": false,
+      "mean_error_m": 1.2692852720812748,
+      "progress_m": 10.380262135578727,
+      "reward": -85.05786553279817,
+      "seed": 7121
+    },
+    {
+      "method": "heuristic",
+      "episode": 22,
+      "success": false,
+      "collision": false,
+      "mean_error_m": 0.318104861039928,
+      "progress_m": 9.348881656094816,
+      "reward": 21.26919728474452,
+      "seed": 7122
+    },
+    {
+      "method": "PPO",
+      "episode": 22,
+      "success": false,
+      "collision": true,
+      "mean_error_m": 0.4383806473850102,
+      "progress_m": 8.558403869365469,
+      "reward": -14.989048554650408,
+      "seed": 7122
+    },
+    {
+      "method": "heuristic",
+      "episode": 23,
+      "success": true,
+      "collision": false,
+      "mean_error_m": 0.13539547730412738,
+      "progress_m": 28.045349675263154,
+      "reward": 114.98464408648043,
+      "seed": 7123
+    },
+    {
+      "method": "PPO",
+      "episode": 23,
+      "success": false,
+      "collision": true,
+      "mean_error_m": 0.4375977760680717,
+      "progress_m": 8.221147140649963,
+      "reward": 3.1353144983205254,
+      "seed": 7123
+    },
+    {
+      "method": "heuristic",
+      "episode": 24,
+      "success": false,
+      "collision": false,
+      "mean_error_m": 0.2100439828591049,
+      "progress_m": 20.510564599844365,
+      "reward": 71.01551949261723,
+      "seed": 7124
+    },
+    {
+      "method": "PPO",
+      "episode": 24,
+      "success": false,
+      "collision": true,
+      "mean_error_m": 0.42285652269817203,
+      "progress_m": 10.34981548672533,
+      "reward": 12.46670759500795,
+      "seed": 7124
+    },
+    {
+      "method": "heuristic",
+      "episode": 25,
+      "success": true,
+      "collision": false,
+      "mean_error_m": 0.1449303409043302,
+      "progress_m": 28.117179574785453,
+      "reward": 113.40988283148927,
+      "seed": 7125
+    },
+    {
+      "method": "PPO",
+      "episode": 25,
+      "success": false,
+      "collision": true,
+      "mean_error_m": 0.4803030582732659,
+      "progress_m": 5.893477988771151,
+      "reward": -2.1088088845742785,
+      "seed": 7125
+    },
+    {
+      "method": "heuristic",
+      "episode": 26,
+      "success": false,
+      "collision": false,
+      "mean_error_m": 0.15398473263406165,
+      "progress_m": 26.149968543860506,
+      "reward": 95.0942201428164,
+      "seed": 7126
+    },
+    {
+      "method": "PPO",
+      "episode": 26,
+      "success": false,
+      "collision": true,
+      "mean_error_m": 0.9431265860414882,
+      "progress_m": 10.462205004625963,
+      "reward": -63.958807235247036,
+      "seed": 7126
+    },
+    {
+      "method": "heuristic",
+      "episode": 27,
+      "success": true,
+      "collision": false,
+      "mean_error_m": 0.09361036190382276,
+      "progress_m": 28.038822452621183,
+      "reward": 114.42429047837976,
+      "seed": 7127
+    },
+    {
+      "method": "PPO",
+      "episode": 27,
+      "success": false,
+      "collision": false,
+      "mean_error_m": 0.9696454819656629,
+      "progress_m": 17.7566638452575,
+      "reward": -71.55029979679212,
+      "seed": 7127
+    },
+    {
+      "method": "heuristic",
+      "episode": 28,
+      "success": false,
+      "collision": true,
+      "mean_error_m": 0.1908373576373308,
+      "progress_m": 5.891539735397525,
+      "reward": -0.4392090241494859,
+      "seed": 7128
+    },
+    {
+      "method": "PPO",
+      "episode": 28,
+      "success": false,
+      "collision": true,
+      "mean_error_m": 0.825247303953268,
+      "progress_m": 5.618632232414908,
+      "reward": -28.72310396806023,
+      "seed": 7128
+    },
+    {
+      "method": "heuristic",
+      "episode": 29,
+      "success": true,
+      "collision": false,
+      "mean_error_m": 0.10876302612514747,
+      "progress_m": 28.096413037849498,
+      "reward": 115.19220116405094,
+      "seed": 7129
+    },
+    {
+      "method": "PPO",
+      "episode": 29,
+      "success": false,
+      "collision": true,
+      "mean_error_m": 1.1765278363824179,
+      "progress_m": 10.44388060890793,
+      "reward": -63.807639587310675,
+      "seed": 7129
+    }
+  ]
+}
