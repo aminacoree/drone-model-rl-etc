@@ -1,0 +1,19 @@
+seed: 42
+image: {width: 640, height: 384, max_depth_m: 10.0}
+drone:
+  size_m: [0.7, 0.7, 0.2]
+  margin_m: 0.15
+  mass_kg: 2.5  # placeholder, measure actual mass
+  height_agl_m: 1.8
+  max_speed_mps: 1.5
+  max_accel_mps2: 1.5
+  max_yaw_rate_rad_s: 0.7
+  response_s: 0.35
+  dt_s: 0.15
+cameras:
+  front: {hfov_deg: 87, pitch_down_deg: 18, offset_m: [0.32, 0, 0]}
+  bottom: {hfov_deg: 87, pitch_down_deg: 90, offset_m: [0, 0, -0.10]}
+map: {size: 48, x_min: -2, x_max: 10, y_min: -6, y_max: 6}
+synthetic: {scenes: 100, pairs_per_scene: 50}
+training: {batch_size: 8, workers: 4, epochs: 25, lr: 0.0003}
+rl: {width: 96, height: 64, steps: 500000, n_envs: 4, episode_steps: 240, perception_error: 0.15}

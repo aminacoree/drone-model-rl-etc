@@ -1,0 +1,7 @@
+[project]
+name = "trail-rgbd-kit"
+version = "0.1.0"
+requires-python = ">=3.11,<3.13"
+dependencies = ["numpy>=1.26,<3", "opencv-python-headless>=4.9", "pyyaml>=6", "pillow>=10", "torch>=2.5", "torchvision>=0.20", "gymnasium>=1.0,<1.3", "stable-baselines3>=2.5,<3", "jupyterlab>=4", "ipykernel", "matplotlib", "tqdm", "requests", "huggingface-hub", "onnx>=1.17", "onnxruntime", "onnxscript"]
+[tool.uv]
+package = false

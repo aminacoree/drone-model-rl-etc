@@ -1,0 +1,35 @@
+{
+  "source": "synthetic",
+  "group": "demo",
+  "split": "test",
+  "view": "front",
+  "K": [
+    337.20964008990796,
+    337.20964008990796,
+    319.5,
+    191.5
+  ],
+  "camera": {
+    "hfov_deg": 87,
+    "pitch_down_deg": 18,
+    "offset_m": [
+      0.32,
+      0,
+      0
+    ]
+  },
+  "position": [
+    3,
+    1.802914606014196,
+    1.7208084762426488
+  ],
+  "yaw_rad": 0.07848134163936449,
+  "pair": "demo",
+  "depth_type": "axial",
+  "uid": "front",
+  "depth_units": "mm; 0 invalid",
+  "depth_available": true,
+  "mask_available": true,
+  "width": 640,
+  "height": 384
+}

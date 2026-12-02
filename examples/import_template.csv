@@ -1,0 +1,2 @@
+source,group,split,view,rgb,depth,depth_encoding,depth_scale,mask,mapping_json,K_json,crop_json
+my_data,run_001,train,front,rgb/0001.jpg,depth/0001.png,scaled_axial,0.001,labels/0001.png,"{""0"":0,""1"":1,""255"":255}","[450,450,319.5,191.5]",
