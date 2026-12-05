@@ -47,7 +47,31 @@ The extended evaluations used matched seeds and a 480-step horizon. The modified
 | Modified | PPO | 0 / 50 | 46 / 50 |
 | Modified | Adapted PPO | 0 / 50 | 40 / 50 |
 
-The [replay artifacts](data/replays/) include GIFs and per-step telemetry. The simulator uses simplified dynamics and obstacle geometry. The project has no PX4 integration or flight validation.
+The simulator uses simplified dynamics and obstacle geometry. The project has no PX4 integration or flight validation.
+
+#### Simulator replays
+
+**Nominal PPO (seed 7103)** collided after 9.45 seconds of simulated time. [Telemetry](data/replays/nominal_ppo_7103.csv)
+
+![Nominal PPO replay showing the simulated trail, bird’s-eye view and trajectory up to the collision](data/replays/nominal_ppo_7103.gif)
+
+<details>
+<summary>Nominal heuristic (seed 7328) · timed out</summary>
+
+The heuristic reached 26.0 m of forward progress before the 480-step timeout. [Telemetry](data/replays/nominal_heuristic_7328.csv)
+
+![Nominal heuristic replay showing its path through the trail until the episode timed out](data/replays/nominal_heuristic_7328.gif)
+
+</details>
+
+<details>
+<summary>Adapted PPO with modified dynamics (seed 7338) · lost trail</summary>
+
+The adapted policy reached 20.3 m of forward progress before losing the trail. [Telemetry](data/replays/modified_adapted_ppo_7338.csv)
+
+![Adapted PPO replay showing the simulated trail and trajectory before the policy lost the trail](data/replays/modified_adapted_ppo_7338.gif)
+
+</details>
 
 ## Data and provenance
 
