@@ -37,6 +37,7 @@ class TrailEnv(gym.Env):
             if self.randomize:
                 d=np.where(r.random(d.shape)<.025,0,d*(1+r.normal(0,.012,d.shape))).astype(np.float32)
             frames.append((d,p,K,cam))
+        self.last_frames=frames  # raw depth for the independent safety gate (trailkit/safety.py)
         local_cfg=copy.deepcopy(c);local_cfg['drone']=self.d; m=fuse(frames,local_cfg)
         goal=np.array([28.,self.scene.center(28)])+self.gps_bias; bearing=np.arctan2(*(goal-self.pos[:2])[::-1])-self.yaw
         v=yaw_rot(self.yaw)[:2,:2].T@self.vel

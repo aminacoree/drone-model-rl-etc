@@ -9,7 +9,16 @@ class Block(nn.Sequential):
 class TrailNet(nn.Module):
     """Compact RGB U-Net; raw depth stays separate for geometric projection."""
     def __init__(self):
-        super().__init__(); self.e1=Block(3,24); self.e2=Block(24,48); self.e3=Block(48,96); self.b=Block(96,128); self.d3=Block(224,96);self.d2=Block(144,48);self.d1=Block(72,24);self.out=nn.Conv2d(24,len(CLASSES),1);self.pool=nn.MaxPool2d(2)
+        super().__init__();
+        self.e1=Block(3,24); 
+        self.e2=Block(24,48); 
+        self.e3=Block(48,96); 
+        self.b=Block(96,128);
+        self.d3=Block(224,96);
+        self.d2=Block(144,48);
+        self.d1=Block(72,24);
+        self.out=nn.Conv2d(24,len(CLASSES),1);
+        self.pool=nn.MaxPool2d(2)
     def forward(self,x):
         def up(a,b): return torch.cat([nn.functional.interpolate(a,size=b.shape[-2:],mode='bilinear',align_corners=False),b],1)
         a=self.e1(x);b=self.e2(self.pool(a));c=self.e3(self.pool(b));d=self.b(self.pool(c));return self.out(self.d1(up(self.d2(up(self.d3(up(d,c)),b)),a)))

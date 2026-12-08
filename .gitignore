@@ -44,3 +44,16 @@ __pycache__/
 !/data/replays/nominal_ppo_7103_terminal.png
 /data/tartan/*
 !/data/tartan/rgb_depth_pairs.csv
+!/data/trail_eval_*.json
+!/data/checkpoints/segmentation_public.pt
+!/data/checkpoints/segmentation_public.metrics.json
+!/data/checkpoints/segmentation_joint.pt
+!/data/checkpoints/segmentation_joint.onnx
+!/data/checkpoints/segmentation_joint.metrics.json
+!/data/checkpoints/residual_policy.zip
+!/data/checkpoints/residual_policy.onnx
+!/data/checkpoints/residual_policy_safe_best.zip
+!/data/checkpoints/residual_policy_safe_best.onnx
+!/data/checkpoints/residual_policy_gate_best.zip
+!/data/checkpoints/residual_policy_gate_best.onnx
+/rec/

@@ -80,3 +80,24 @@ The source notebooks and checkpoints use registered RGB and metric axial depth f
 The Freiburg data and Freiburg-trained weights are external to this export. To rerun the camera bench with the recorded model setup, obtain the dataset under the source terms, run [the retraining notebook](notebooks/freiburg_retrain.ipynb) to create `data/checkpoints/segmentation_freiburg.pt`, and run `uv run python live_perception.py --sample examples/sample/front --out data/live/local_sample`. The dataset authors are Abhinav Valada, Gabriel Oliveira, Thomas Brox and Wolfram Burgard, *Deep Multispectral Semantic Scene Understanding of Forested Environments Using Multimodal Fusion* (ISER, 2016). [Dataset terms and citation](https://deepscene.cs.uni-freiburg.de/#datasets)
 
 The import history reconstructs milestones from workspace file creation and modification times on 2 December 2026 (UTC+05:00). The first snapshot shares its extraction timestamp. Later milestones use the latest recorded timestamp for the relevant files, and this README is dated at import. Local filesystem paths were removed from notebook output. The recorded runs describe the prototype at each stage.
+
+## Residual RL, depth safety gate and live demo (December 2026)
+
+- `trailkit/follow.py`: geometric trail follower (row runs on the BEV trail channel, polynomial fit, pure pursuit).
+- `trailkit/residual.py`: PPO residual on top of the follower (lateral offset, speed scale, yaw). `train_residual.py --safety-obs` trains with the depth safety gate inside the loop. Its points are given to the policy as an extra map channel, and timeouts are penalised.
+- `trailkit/safety.py`: depth safety gate. It limits speed to the braking distance over a swept footprint and remembers obstacle points as the drone moves. It forgets a point only after the camera has seen through it.
+- `segmentation_public.pt`: U-Net retrained on public trail datasets (`import_public_trails.py`, `train_segmentation.py`).
+- `eval_trail.py`, `diag_collisions.py`: evaluation and per-collision analysis. Checkpoints are selected on seeds 7100–7299 and reported on held-out seeds 8000–8199.
+
+Held-out results in the simulator, 200 episodes (`data/trail_eval_*holdout.json`):
+
+| Setup | Success | Collision | Stuck |
+|---|---|---|---|
+| Residual RL, no gate | 66% | 32% | 2% |
+| Residual RL + gate added afterwards | 46% | 4% | 50% |
+| Retrained with gate in loop (`residual_policy_safe_best`) | 53% | 4% | 43% |
+| Gate as policy input + timeout penalty (`residual_policy_gate_best`) | 65% | 4% | 31% |
+
+These numbers come from the simplified simulator only. The gate has not yet been tested on real RealSense depth outdoors.
+
+Live demo with a RealSense D435i: `./run_demo.sh` on Linux, or `demo.bat realsense --front <serial> --checkpoint data/checkpoints/segmentation_public.pt --residual data/checkpoints/residual_policy_gate_best.onnx` on Windows. Daily reports (in Russian) are in `docs/reports/`.
