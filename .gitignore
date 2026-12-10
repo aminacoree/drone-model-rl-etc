@@ -57,3 +57,5 @@ __pycache__/
 !/data/checkpoints/residual_policy_gate_best.zip
 !/data/checkpoints/residual_policy_gate_best.onnx
 /rec/
+/ref/
+demo.log
